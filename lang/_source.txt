@@ -147,3 +147,29 @@
 147	удалять можно только папки внутри папки версий	only folders inside the versions folder can be deleted
 148	ярлыки на рабочем столе поддерживаются только в Windows	desktop shortcuts are supported only on Windows
 149	не удалось создать ярлык	could not create the shortcut
+150	Новое окно (Qt)	New window (Qt)
+151	Открыть папку themes	Open themes folder
+152	Обновить список тем	Refresh theme list
+153	Выбрать картинку...	Choose image...
+154	Добавить анимированную картинку...	Add animated image...
+155	Убрать картинку	Remove image
+156	Анимация без шва: конец плавно переходит в начало	Seamless animation: the end fades smoothly into the beginning
+157	Движущийся фон (когда нет картинки)	Moving background (when there is no image)
+158	Волны	Waves
+159	Цветные пятна	Color blobs
+160	Картинка	Image
+161	Анимированная картинка	Animated image
+162	Закрыть	Close
+163	Размер интерфейса:	Interface size:
+164	Прозрачность окна:	Window transparency:
+165	Прозрачность кнопок, вкладок и панелей:	Transparency of buttons, tabs and panels:
+166	Вид движущегося фона:	Moving background style:
+167	Старая версия	Old version
+168	Картинки	Images
+169	Не удалось использовать картинку: {e}	Could not use the image: {e}
+170	Анимация	Animation
+171	Да	Yes
+172	Нет	No
+173	картинка не читается	the image cannot be read
+174	это не анимация или файл не читается	this is not an animation or the file cannot be read
+175	Синяя (образец Qt)	Blue (Qt sample)

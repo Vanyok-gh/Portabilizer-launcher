@@ -147,3 +147,29 @@
 147	chỉ có thể xóa các thư mục nằm trong thư mục phiên bản
 148	lối tắt trên màn hình nền chỉ được hỗ trợ trên Windows
 149	không thể tạo lối tắt
+150	Cửa sổ mới (Qt)
+151	Mở thư mục themes
+152	Làm mới danh sách giao diện
+153	Chọn ảnh...
+154	Thêm ảnh động...
+155	Bỏ ảnh
+156	Hoạt ảnh liền mạch: đoạn cuối chuyển mượt về đoạn đầu
+157	Nền chuyển động (khi không có ảnh)
+158	Sóng
+159	Đốm màu
+160	Ảnh
+161	Ảnh động
+162	Đóng
+163	Kích thước giao diện:
+164	Độ trong suốt của cửa sổ:
+165	Độ trong suốt của nút, thẻ và bảng:
+166	Kiểu nền chuyển động:
+167	Phiên bản cũ
+168	Hình ảnh
+169	Không dùng được ảnh: {e}
+170	Hoạt ảnh
+171	Có
+172	Không
+173	không đọc được ảnh
+174	đây không phải hoạt ảnh hoặc không đọc được tệp
+175	Xanh dương (mẫu Qt)

@@ -147,3 +147,29 @@
 147	dzēst var tikai mapes versiju mapes iekšpusē
 148	darbvirsmas saīsnes tiek atbalstītas tikai sistēmā Windows
 149	neizdevās izveidot saīsni
+150	Jauns logs (Qt)
+151	Atvērt mapi themes
+152	Atjaunot motīvu sarakstu
+153	Izvēlēties attēlu...
+154	Pievienot animētu attēlu...
+155	Noņemt attēlu
+156	Animācija bez šuves: beigas plūstoši pāriet sākumā
+157	Kustīgs fons (kad nav attēla)
+158	Viļņi
+159	Krāsaini plankumi
+160	Attēls
+161	Animēts attēls
+162	Aizvērt
+163	Saskarnes izmērs:
+164	Loga caurspīdīgums:
+165	Pogu, cilņu un paneļu caurspīdīgums:
+166	Kustīgā fona veids:
+167	Vecā versija
+168	Attēli
+169	Neizdevās izmantot attēlu: {e}
+170	Animācija
+171	Jā
+172	Nē
+173	attēlu nevar nolasīt
+174	tā nav animācija vai failu nevar nolasīt
+175	Zilā (Qt paraugs)

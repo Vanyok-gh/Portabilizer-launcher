@@ -147,3 +147,29 @@
 147	hanya folder di dalam folder versi yang dapat dihapus
 148	pintasan desktop hanya didukung di Windows
 149	gagal membuat pintasan
+150	Jendela baru (Qt)
+151	Buka folder themes
+152	Segarkan daftar tema
+153	Pilih gambar...
+154	Tambah gambar animasi...
+155	Hapus gambar
+156	Animasi tanpa sambungan: akhir beralih mulus ke awal
+157	Latar bergerak (saat tidak ada gambar)
+158	Gelombang
+159	Bercak warna
+160	Gambar
+161	Gambar animasi
+162	Tutup
+163	Ukuran antarmuka:
+164	Transparansi jendela:
+165	Transparansi tombol, tab, dan panel:
+166	Jenis latar bergerak:
+167	Versi lama
+168	Gambar
+169	Gambar tidak dapat digunakan: {e}
+170	Animasi
+171	Ya
+172	Tidak
+173	gambar tidak terbaca
+174	ini bukan animasi atau file tidak terbaca
+175	Biru (contoh Qt)

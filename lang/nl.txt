@@ -147,3 +147,29 @@
 147	alleen mappen binnen de versiemap kunnen worden verwijderd
 148	bureaubladsnelkoppelingen worden alleen in Windows ondersteund
 149	kan de snelkoppeling niet maken
+150	Nieuw venster (Qt)
+151	Map themes openen
+152	Themalijst vernieuwen
+153	Afbeelding kiezen...
+154	Geanimeerde afbeelding toevoegen...
+155	Afbeelding verwijderen
+156	Naadloze animatie: het einde loopt vloeiend over in het begin
+157	Bewegende achtergrond (als er geen afbeelding is)
+158	Golven
+159	Kleurvlekken
+160	Afbeelding
+161	Geanimeerde afbeelding
+162	Sluiten
+163	Grootte van de interface:
+164	Doorzichtigheid van het venster:
+165	Doorzichtigheid van knoppen, tabbladen en panelen:
+166	Type bewegende achtergrond:
+167	Oude versie
+168	Afbeeldingen
+169	Kan de afbeelding niet gebruiken: {e}
+170	Animatie
+171	Ja
+172	Nee
+173	afbeelding kan niet worden gelezen
+174	dit is geen animatie of het bestand kan niet worden gelezen
+175	Blauw (Qt-voorbeeld)

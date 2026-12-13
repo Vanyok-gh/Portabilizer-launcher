@@ -147,3 +147,29 @@
 147	brisati se mogu samo mape unutar mape verzija
 148	prečaci na radnoj površini podržani su samo u sustavu Windows
 149	nije moguće stvoriti prečac
+150	Novi prozor (Qt)
+151	Otvori mapu themes
+152	Osvježi popis tema
+153	Odaberi sliku...
+154	Dodaj animiranu sliku...
+155	Ukloni sliku
+156	Animacija bez šava: kraj glatko prelazi u početak
+157	Pokretna pozadina (kad nema slike)
+158	Valovi
+159	Šarene mrlje
+160	Slika
+161	Animirana slika
+162	Zatvori
+163	Veličina sučelja:
+164	Prozirnost prozora:
+165	Prozirnost gumba, kartica i ploča:
+166	Izgled pokretne pozadine:
+167	Stara verzija
+168	Slike
+169	Nije uspjela upotreba slike: {e}
+170	Animacija
+171	Da
+172	Ne
+173	slika se ne može pročitati
+174	ovo nije animacija ili se datoteka ne može pročitati
+175	Plava (Qt uzorak)

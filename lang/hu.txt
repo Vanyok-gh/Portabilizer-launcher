@@ -147,3 +147,29 @@
 147	csak a verziók mappáján belüli mappák törölhetők
 148	az asztali parancsikonok csak Windowson támogatottak
 149	nem sikerült létrehozni a parancsikont
+150	Új ablak (Qt)
+151	A themes mappa megnyitása
+152	Témalista frissítése
+153	Kép választása...
+154	Animált kép hozzáadása...
+155	Kép eltávolítása
+156	Varratmentes animáció: a vége simán átmegy az elejébe
+157	Mozgó háttér (ha nincs kép)
+158	Hullámok
+159	Színes foltok
+160	Kép
+161	Animált kép
+162	Bezárás
+163	Felület mérete:
+164	Ablak átlátszósága:
+165	Gombok, fülek és panelek átlátszósága:
+166	Mozgó háttér stílusa:
+167	Régi verzió
+168	Képek
+169	Nem sikerült a kép használata: {e}
+170	Animáció
+171	Igen
+172	Nem
+173	a kép nem olvasható
+174	ez nem animáció, vagy a fájl nem olvasható
+175	Kék (Qt minta)

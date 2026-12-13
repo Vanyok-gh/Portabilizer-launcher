@@ -147,3 +147,29 @@
 147	smazat lze pouze složky uvnitř složky verzí
 148	zástupci na ploše jsou podporováni pouze ve Windows
 149	nepodařilo se vytvořit zástupce
+150	Nové okno (Qt)
+151	Otevřít složku themes
+152	Obnovit seznam motivů
+153	Vybrat obrázek...
+154	Přidat animovaný obrázek...
+155	Odebrat obrázek
+156	Plynulá smyčka: konec přechází v začátek
+157	Pohyblivé pozadí (když není obrázek)
+158	Vlny
+159	Barevné skvrny
+160	Obrázek
+161	Animovaný obrázek
+162	Zavřít
+163	Velikost rozhraní:
+164	Průhlednost okna:
+165	Průhlednost tlačítek, karet a panelů:
+166	Vzhled pohyblivého pozadí:
+167	Stará verze
+168	Obrázky
+169	Nepodařilo se použít obrázek: {e}
+170	Animace
+171	Ano
+172	Ne
+173	obrázek nelze načíst
+174	není to animace nebo soubor nelze načíst
+175	Modrá (vzor Qt)

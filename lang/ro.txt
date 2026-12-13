@@ -147,3 +147,29 @@
 147	pot fi șterse doar folderele din interiorul folderului versiunilor
 148	scurtăturile pe desktop sunt acceptate doar în Windows
 149	nu s-a putut crea scurtătura
+150	Fereastră nouă (Qt)
+151	Deschide folderul themes
+152	Actualizează lista de teme
+153	Alege imaginea...
+154	Adaugă imagine animată...
+155	Elimină imaginea
+156	Animație fără cusur: sfârșitul trece lin în început
+157	Fundal animat (când nu există imagine)
+158	Valuri
+159	Pete de culoare
+160	Imagine
+161	Imagine animată
+162	Închide
+163	Dimensiunea interfeței:
+164	Transparența ferestrei:
+165	Transparența butoanelor, filelor și panourilor:
+166	Aspectul fundalului animat:
+167	Versiunea veche
+168	Imagini
+169	Nu s-a putut folosi imaginea: {e}
+170	Animație
+171	Da
+172	Nu
+173	imaginea nu poate fi citită
+174	nu este o animație sau fișierul nu poate fi citit
+175	Albastră (modelul Qt)

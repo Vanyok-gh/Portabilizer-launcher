@@ -147,3 +147,29 @@
 147	Es können nur Ordner innerhalb des Versionsordners gelöscht werden
 148	Desktopverknüpfungen werden nur unter Windows unterstützt
 149	Die Verknüpfung konnte nicht erstellt werden
+150	Neues Fenster (Qt)
+151	Ordner themes öffnen
+152	Designliste aktualisieren
+153	Bild wählen...
+154	Animiertes Bild hinzufügen...
+155	Bild entfernen
+156	Nahtlose Animation: Das Ende geht fließend in den Anfang über
+157	Bewegter Hintergrund (wenn kein Bild gewählt ist)
+158	Wellen
+159	Farbflecken
+160	Bild
+161	Animiertes Bild
+162	Schließen
+163	Größe der Oberfläche:
+164	Fenstertransparenz:
+165	Transparenz von Schaltflächen, Registerkarten und Bereichen:
+166	Art des bewegten Hintergrunds:
+167	Alte Version
+168	Bilder
+169	Bild konnte nicht verwendet werden: {e}
+170	Animation
+171	Ja
+172	Nein
+173	Bild nicht lesbar
+174	keine Animation oder Datei nicht lesbar
+175	Blau (Qt-Muster)

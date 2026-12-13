@@ -22,15 +22,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install pyinstaller
-      - run: python -m PyInstaller --noconfirm --clean --onefile --windowed --name "Portabilizer Launcher" --icon launcher.ico launcher.py
+      - run: python -m pip install pyinstaller PySide6
+      - run: python -m PyInstaller --noconfirm --clean --onefile --windowed --name "Portabilizer Launcher" --icon launcher.ico --hidden-import launcher_qt --exclude-module PySide6.QtWebEngineCore --exclude-module PySide6.QtQml --exclude-module PySide6.QtQuick --exclude-module PySide6.Qt3DCore --exclude-module PySide6.QtMultimedia launcher.py
       - name: Pack
         shell: pwsh
         run: |
           $v = "${{ env.TAG }}" -replace '^(launcher-)?[vV]',''
           # рядом с exe: bat, который при блокировке exe открывает лаунчер через Python, и исходники в source
           New-Item -ItemType Directory source | Out-Null
-          Copy-Item launcher.py,pz_core.py,pz_i18n.py,pz_icons.py,pz_lang_data.py,pz_theme.py source\
+          Copy-Item launcher.py,pz_core.py,pz_i18n.py,pz_icons.py,pz_lang_data.py,pz_theme.py,launcher_qt.py,pz_qt_look.py,pz_qt_anim.py source\
           Copy-Item "Portabilizer Launcher.bat" dist\
           Compress-Archive -Path "dist\Portabilizer Launcher.exe","dist\Portabilizer Launcher.bat","source" -DestinationPath "Portabilizer-Launcher-v$v.zip"
       - name: Publish

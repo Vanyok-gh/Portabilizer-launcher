@@ -147,3 +147,29 @@
 147	bare mapper inne i versjonsmappen kan slettes
 148	snarveier på skrivebordet støttes bare i Windows
 149	kunne ikke opprette snarveien
+150	Nytt vindu (Qt)
+151	Åpne mappen themes
+152	Oppdater temalisten
+153	Velg bilde...
+154	Legg til animert bilde...
+155	Fjern bildet
+156	Sømløs animasjon: slutten går jevnt over i begynnelsen
+157	Bevegelig bakgrunn (når det ikke er noe bilde)
+158	Bølger
+159	Fargeflekker
+160	Bilde
+161	Animert bilde
+162	Lukk
+163	Størrelse på grensesnittet:
+164	Gjennomsiktighet for vinduet:
+165	Gjennomsiktighet for knapper, faner og paneler:
+166	Type bevegelig bakgrunn:
+167	Gammel versjon
+168	Bilder
+169	Kunne ikke bruke bildet: {e}
+170	Animasjon
+171	Ja
+172	Nei
+173	bildet kan ikke leses
+174	dette er ikke en animasjon, eller filen kan ikke leses
+175	Blå (Qt-forbilde)

@@ -147,3 +147,29 @@
 147	vain versioiden kansion sisällä olevia kansioita voi poistaa
 148	työpöydän pikakuvakkeita tuetaan vain Windowsissa
 149	pikakuvakkeen luonti epäonnistui
+150	Uusi ikkuna (Qt)
+151	Avaa themes-kansio
+152	Päivitä teemaluettelo
+153	Valitse kuva...
+154	Lisää animoitu kuva...
+155	Poista kuva
+156	Saumaton animaatio: loppu liittyy sulavasti alkuun
+157	Liikkuva tausta (kun kuvaa ei ole)
+158	Aallot
+159	Väriläiskät
+160	Kuva
+161	Animoitu kuva
+162	Sulje
+163	Käyttöliittymän koko:
+164	Ikkunan läpinäkyvyys:
+165	Painikkeiden, välilehtien ja paneelien läpinäkyvyys:
+166	Liikkuvan taustan tyyli:
+167	Vanha versio
+168	Kuvat
+169	Kuvaa ei voitu käyttää: {e}
+170	Animaatio
+171	Kyllä
+172	Ei
+173	kuvaa ei voi lukea
+174	tämä ei ole animaatio tai tiedostoa ei voi lukea
+175	Sininen (Qt-malli)
