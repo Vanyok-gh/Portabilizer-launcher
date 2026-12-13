@@ -147,3 +147,29 @@
 147	usuwać można tylko foldery wewnątrz folderu wersji
 148	skróty na pulpicie są obsługiwane tylko w systemie Windows
 149	nie udało się utworzyć skrótu
+150	Nowe okno (Qt)
+151	Otwórz folder themes
+152	Odśwież listę motywów
+153	Wybierz obrazek...
+154	Dodaj animowany obrazek...
+155	Usuń obrazek
+156	Animacja bez szwu: koniec płynnie przechodzi w początek
+157	Ruchome tło (gdy nie ma obrazka)
+158	Fale
+159	Kolorowe plamy
+160	Obrazek
+161	Animowany obrazek
+162	Zamknij
+163	Rozmiar interfejsu:
+164	Przezroczystość okna:
+165	Przezroczystość przycisków, kart i paneli:
+166	Rodzaj ruchomego tła:
+167	Stara wersja
+168	Obrazki
+169	Nie udało się użyć obrazka: {e}
+170	Animacja
+171	Tak
+172	Nie
+173	nie można odczytać obrazka
+174	to nie animacja albo nie można odczytać pliku
+175	Niebieski (wzorzec Qt)

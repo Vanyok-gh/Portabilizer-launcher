@@ -17,11 +17,11 @@ import pz_icons
 import pz_theme as T
 from pz_i18n import LANGS, detect_lang, get_lang, lang_name, set_lang, tr
 
-VERSION = "0.8"
+VERSION = "0.9"
 REPO_URL = f"https://github.com/{C.OWNER}/{C.REPO}"
 DEFAULTS = {"show_beta": True, "close_after_launch": False, "mode": "normal", "last_tag": "",
             "versions_dir": "", "versions_repo": "", "offer_version_shortcut": True}
-RESTART = {"flag": False, "geometry": ""}            # смена языка перезапускает окно (см. run)
+RESTART = {"flag": False, "geometry": "", "qt": False}            # смена языка перезапускает окно (см. run)
 
 
 def init_language(settings: dict):
@@ -561,7 +561,7 @@ def gui(_hook=None):
             return
         tint = res[1] if messagebox.askyesno(
             tr("Свой цвет"), tr("Подкрасить в этот цвет и фон окна?\n\nНет - фон останется нейтральным."),
-            parent=root) else "#808080"
+            parent=root) else None
         try:
             t = T.make_theme_from_color(res[1], base["kind"], bg_tint=tint, name="Мой цвет")
             d = C.data_dir() / "themes"
@@ -580,6 +580,16 @@ def gui(_hook=None):
     ttk.Button(tab_look, text=tr("Выбрать свой цвет..."), style="Accent.TButton",
                command=pick_my_color).grid(row=6, column=0, columnspan=2, sticky="w", padx=12,
                                            pady=(14, 4))
+    def to_qt():
+        if ui["busy"]:
+            return
+        save()
+        RESTART.update(qt=True)
+        root.destroy()
+
+    if qt_available():
+        ttk.Button(tab_look, text=tr("Новое окно (Qt)"), command=to_qt).grid(
+            row=7, column=0, columnspan=2, sticky="w", padx=12, pady=4)
     sync_look_vars()
 
     # --- Язык: как в Windows - сверху название на самом языке, под ним оно же на языке интерфейса
@@ -1010,14 +1020,36 @@ def gui(_hook=None):
     root.mainloop()
 
 
-def run():
-    """Запускает окно; смена языка закрывает его и открывает заново уже на новом языке."""
+def qt_available() -> bool:
+    """Есть ли PySide6 (в собранном exe он внутри) и окно на Qt рядом."""
+    try:
+        import importlib.util
+        return all(importlib.util.find_spec(m) is not None for m in ("PySide6", "launcher_qt"))
+    except (ImportError, ValueError):
+        return False
+
+
+def run(argv=()):
+    """Открывает окно: на Qt (если есть PySide6) или старое на Tkinter. Смена языка перезапускает окно."""
+    want = "classic" if "--classic" in argv else "qt"
     while True:
-        RESTART["flag"] = False
+        if want == "qt" and qt_available():
+            sys.modules.setdefault("launcher", sys.modules[__name__])   # тот же модуль, не вторая копия
+            try:
+                import launcher_qt
+                want = launcher_qt.main()
+            except Exception:                              # noqa: BLE001 - Qt не поднялся: старое окно
+                want = "classic"
+            if want is None:
+                break
+            continue
+        RESTART.update(flag=False, qt=False)
         gui()
-        if not RESTART["flag"]:
+        if RESTART["qt"]:
+            want = "qt"
+        elif not RESTART["flag"]:
             break
 
 
 if __name__ == "__main__":
-    run()
+    run(sys.argv[1:])

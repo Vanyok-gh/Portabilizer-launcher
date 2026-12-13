@@ -147,3 +147,29 @@
 147	bara mappar i versionsmappen kan tas bort
 148	genvägar på skrivbordet stöds bara i Windows
 149	det gick inte att skapa genvägen
+150	Nytt fönster (Qt)
+151	Öppna mappen themes
+152	Uppdatera temalistan
+153	Välj bild...
+154	Lägg till animerad bild...
+155	Ta bort bilden
+156	Sömlös animation: slutet övergår mjukt i början
+157	Rörlig bakgrund (när ingen bild finns)
+158	Vågor
+159	Färgfläckar
+160	Bild
+161	Animerad bild
+162	Stäng
+163	Gränssnittets storlek:
+164	Fönstrets genomskinlighet:
+165	Genomskinlighet för knappar, flikar och paneler:
+166	Typ av rörlig bakgrund:
+167	Gammal version
+168	Bilder
+169	Det gick inte att använda bilden: {e}
+170	Animation
+171	Ja
+172	Nej
+173	bilden kan inte läsas
+174	det är ingen animation eller filen kan inte läsas
+175	Blå (Qt-förlaga)

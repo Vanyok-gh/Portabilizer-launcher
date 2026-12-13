@@ -147,3 +147,29 @@
 147	galima trinti tik aplankus versijų aplanko viduje
 148	nuorodos darbalaukyje palaikomos tik sistemoje „Windows“
 149	nepavyko sukurti nuorodos
+150	Naujas langas (Qt)
+151	Atidaryti aplanką themes
+152	Atnaujinti temų sąrašą
+153	Pasirinkti paveikslėlį...
+154	Pridėti animuotą paveikslėlį...
+155	Pašalinti paveikslėlį
+156	Animacija be siūlės: pabaiga sklandžiai pereina į pradžią
+157	Judantis fonas (kai nėra paveikslėlio)
+158	Bangos
+159	Spalvotos dėmės
+160	Paveikslėlis
+161	Animuotas paveikslėlis
+162	Uždaryti
+163	Sąsajos dydis:
+164	Lango permatomumas:
+165	Mygtukų, kortelių ir skydelių permatomumas:
+166	Judančio fono tipas:
+167	Senoji versija
+168	Paveikslėliai
+169	Nepavyko panaudoti paveikslėlio: {e}
+170	Animacija
+171	Taip
+172	Ne
+173	paveikslėlio nepavyksta perskaityti
+174	tai ne animacija arba failo nepavyksta perskaityti
+175	Mėlyna (Qt pavyzdys)

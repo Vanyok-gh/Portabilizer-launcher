@@ -147,3 +147,29 @@
 147	yalnızca sürüm klasörünün içindeki klasörler silinebilir
 148	masaüstü kısayolları yalnızca Windows'ta desteklenir
 149	kısayol oluşturulamadı
+150	Yeni pencere (Qt)
+151	themes klasörünü aç
+152	Tema listesini yenile
+153	Resim seç...
+154	Hareketli resim ekle...
+155	Resmi kaldır
+156	Kesintisiz animasyon: son, başlangıca yumuşakça geçer
+157	Hareketli arka plan (resim yokken)
+158	Dalgalar
+159	Renkli lekeler
+160	Resim
+161	Hareketli resim
+162	Kapat
+163	Arayüz boyutu:
+164	Pencere saydamlığı:
+165	Düğme, sekme ve panel saydamlığı:
+166	Hareketli arka plan türü:
+167	Eski sürüm
+168	Resimler
+169	Resim kullanılamadı: {e}
+170	Animasyon
+171	Evet
+172	Hayır
+173	resim okunamıyor
+174	bu bir animasyon değil veya dosya okunamıyor
+175	Mavi (Qt örneği)

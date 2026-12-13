@@ -14,14 +14,17 @@ def check(c, msg):
 
 root = Path(__file__).resolve().parent.parent
 keys = set()
-for f in ("launcher.py", "pz_core.py"):
+for f in ("launcher.py", "launcher_qt.py", "pz_core.py"):
     for node in ast.walk(ast.parse((root / f).read_text(encoding="utf-8"))):
         if isinstance(node, ast.Call) and getattr(node.func, "id", "") == "tr" and node.args \
                 and isinstance(node.args[0], ast.Constant) and isinstance(node.args[0].value, str):
             keys.add(node.args[0].value)
 # имена тем и режимов, которые идут в tr() через переменные
 import pz_theme as T
-keys |= set(T.APPEARANCES.values()) | {t["name"] for t in T.THEMES_BUILTIN.values()} | {"Мой цвет"}
+keys |= set(T.APPEARANCES.values()) | {t["name"] for t in T.THEMES_BUILTIN.values()} | {"Мой цвет", "Синяя (образец Qt)", "Волны", "Цветные пятна", "Открыть папку themes",
+                                                                      "Выбрать свой цвет...", "Обновить список тем", "Выбрать картинку...",
+                                                                      "Добавить анимированную картинку...", "Убрать картинку",
+                                                                      "Размер интерфейса:", "Прозрачность окна:"}
 keys |= {"Что нового", "Лаунчер", "Менеджер версий", "Оформление", "Язык", "Журнал", "О программе",
          "Б", "КБ", "МБ", "ГБ"}
 for k in sorted(keys):

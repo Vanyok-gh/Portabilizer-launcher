@@ -147,3 +147,29 @@
 147	si possono eliminare solo le cartelle all'interno della cartella delle versioni
 148	i collegamenti sul desktop sono supportati solo in Windows
 149	impossibile creare il collegamento
+150	Nuova finestra (Qt)
+151	Apri la cartella themes
+152	Aggiorna l'elenco dei temi
+153	Scegli immagine...
+154	Aggiungi immagine animata...
+155	Rimuovi immagine
+156	Animazione senza stacchi: la fine si fonde con l'inizio
+157	Sfondo in movimento (quando non c'è un'immagine)
+158	Onde
+159	Macchie di colore
+160	Immagine
+161	Immagine animata
+162	Chiudi
+163	Dimensione dell'interfaccia:
+164	Trasparenza della finestra:
+165	Trasparenza di pulsanti, schede e pannelli:
+166	Tipo di sfondo in movimento:
+167	Versione precedente
+168	Immagini
+169	Impossibile usare l'immagine: {e}
+170	Animazione
+171	Sì
+172	No
+173	immagine illeggibile
+174	non è un'animazione o il file è illeggibile
+175	Blu (modello Qt)

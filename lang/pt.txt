@@ -147,3 +147,29 @@
 147	só é possível excluir pastas dentro da pasta de versões
 148	atalhos na área de trabalho são compatíveis apenas com o Windows
 149	não foi possível criar o atalho
+150	Janela nova (Qt)
+151	Abrir pasta themes
+152	Atualizar lista de temas
+153	Escolher imagem...
+154	Adicionar imagem animada...
+155	Remover imagem
+156	Animação sem emenda: o fim passa suavemente para o início
+157	Fundo em movimento (quando não há imagem)
+158	Ondas
+159	Manchas coloridas
+160	Imagem
+161	Imagem animada
+162	Fechar
+163	Tamanho da interface:
+164	Transparência da janela:
+165	Transparência de botões, abas e painéis:
+166	Tipo de fundo em movimento:
+167	Versão antiga
+168	Imagens
+169	Não foi possível usar a imagem: {e}
+170	Animação
+171	Sim
+172	Não
+173	não é possível ler a imagem
+174	não é uma animação ou o arquivo não pode ser lido
+175	Azul (modelo Qt)

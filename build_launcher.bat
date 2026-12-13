@@ -11,10 +11,10 @@ if errorlevel 1 (
   exit /b 1
 )
 echo [1/2] Ставлю pyinstaller...
-python -m pip install --upgrade pyinstaller
+python -m pip install --upgrade pyinstaller PySide6
 if errorlevel 1 goto fail
 echo [2/2] Собираю exe...
-python -m PyInstaller --noconfirm --clean --onefile --windowed --name "Portabilizer Launcher" --icon launcher.ico launcher.py
+python -m PyInstaller --noconfirm --clean --onefile --windowed --name "Portabilizer Launcher" --icon launcher.ico --hidden-import launcher_qt launcher.py
 if errorlevel 1 goto fail
 echo.
 copy /Y "Portabilizer Launcher.bat" "dist\Portabilizer Launcher.bat" >nul

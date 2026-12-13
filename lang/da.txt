@@ -147,3 +147,29 @@
 147	kun mapper inde i versionsmappen kan slettes
 148	genveje på skrivebordet understøttes kun i Windows
 149	genvejen kunne ikke oprettes
+150	Nyt vindue (Qt)
+151	Åbn mappen themes
+152	Opdater listen over temaer
+153	Vælg billede...
+154	Tilføj animeret billede...
+155	Fjern billedet
+156	Sømløs animation: slutningen går blødt over i begyndelsen
+157	Bevægelig baggrund (når der ikke er et billede)
+158	Bølger
+159	Farvepletter
+160	Billede
+161	Animeret billede
+162	Luk
+163	Grænsefladens størrelse:
+164	Vinduets gennemsigtighed:
+165	Gennemsigtighed for knapper, faner og paneler:
+166	Type af bevægelig baggrund:
+167	Gammel version
+168	Billeder
+169	Kunne ikke bruge billedet: {e}
+170	Animation
+171	Ja
+172	Nej
+173	billedet kan ikke læses
+174	det er ikke en animation, eller filen kan ikke læses
+175	Blå (Qt-forlæg)

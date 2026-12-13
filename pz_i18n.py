@@ -51,6 +51,33 @@ def tr(key: str, **kw) -> str:
 
 # русский ключ: (английский, эстонский, французский, испанский)
 TABLE = {
+    # --- окно на Qt
+    'Новое окно (Qt)': ('New window (Qt)', 'Uus aken (Qt)', 'Nouvelle fenêtre (Qt)', 'Ventana nueva (Qt)'),
+    'Открыть папку themes': ('Open themes folder', 'Ava kaust themes', 'Ouvrir le dossier themes', 'Abrir carpeta themes'),
+    'Обновить список тем': ('Refresh theme list', 'Värskenda teemade loendit', 'Actualiser la liste des thèmes', 'Actualizar lista de temas'),
+    'Выбрать картинку...': ('Choose image...', 'Vali pilt...', 'Choisir une image...', 'Elegir imagen...'),
+    'Добавить анимированную картинку...': ('Add animated image...', 'Lisa animeeritud pilt...', 'Ajouter une image animée...', 'Añadir imagen animada...'),
+    'Убрать картинку': ('Remove image', 'Eemalda pilt', "Retirer l'image", 'Quitar imagen'),
+    'Анимация без шва: конец плавно переходит в начало': ('Seamless animation: the end fades smoothly into the beginning', 'Õmbluseta animatsioon: lõpp läheb sujuvalt üle alguseks', "Animation sans raccord : la fin s'enchaîne en douceur avec le début", 'Animación sin cortes: el final enlaza suavemente con el principio'),
+    'Движущийся фон (когда нет картинки)': ('Moving background (when there is no image)', 'Liikuv taust (kui pilti pole)', 'Fond animé (sans image)', 'Fondo en movimiento (cuando no hay imagen)'),
+    'Волны': ('Waves', 'Lained', 'Vagues', 'Olas'),
+    'Цветные пятна': ('Color blobs', 'Värvilaigud', 'Taches de couleur', 'Manchas de color'),
+    'Картинка': ('Image', 'Pilt', 'Image', 'Imagen'),
+    'Анимированная картинка': ('Animated image', 'Animeeritud pilt', 'Image animée', 'Imagen animada'),
+    'Закрыть': ('Close', 'Sulge', 'Fermer', 'Cerrar'),
+    'Размер интерфейса:': ('Interface size:', 'Liidese suurus:', "Taille de l'interface :", 'Tamaño de la interfaz:'),
+    'Прозрачность окна:': ('Window transparency:', 'Akna läbipaistvus:', 'Transparence de la fenêtre :', 'Transparencia de la ventana:'),
+    'Прозрачность кнопок, вкладок и панелей:': ('Transparency of buttons, tabs and panels:', 'Nuppude, vahekaartide ja paneelide läbipaistvus:', 'Transparence des boutons, onglets et panneaux :', 'Transparencia de botones, pestañas y paneles:'),
+    'Вид движущегося фона:': ('Moving background style:', 'Liikuva tausta tüüp:', 'Type de fond animé :', 'Tipo de fondo en movimiento:'),
+    'Старая версия': ('Old version', 'Vana versioon', 'Ancienne version', 'Versión antigua'),
+    'Картинки': ('Images', 'Pildid', 'Images', 'Imágenes'),
+    'Не удалось использовать картинку: {e}': ('Could not use the image: {e}', 'Pildi kasutamine ei õnnestunud: {e}', "Impossible d'utiliser l'image : {e}", 'No se pudo usar la imagen: {e}'),
+    'Анимация': ('Animation', 'Animatsioon', 'Animation', 'Animación'),
+    'Да': ('Yes', 'Jah', 'Oui', 'Sí'),
+    'Нет': ('No', 'Ei', 'Non', 'No'),
+    'картинка не читается': ('the image cannot be read', 'pilti ei saa lugeda', 'image illisible', 'no se puede leer la imagen'),
+    'это не анимация или файл не читается': ('this is not an animation or the file cannot be read', 'see pole animatsioon või faili ei saa lugeda', "ce n'est pas une animation ou le fichier est illisible", 'no es una animación o el archivo no se puede leer'),
+    'Синяя (образец Qt)': ('Blue (Qt sample)', 'Sinine (Qt näidis)', 'Bleue (modèle Qt)', 'Azul (modelo Qt)'),
     # --- модель
     "Версий в GitHub: {n}.": ("Versions on GitHub: {n}.", "Versioone GitHubis: {n}.",
                               "Versions sur GitHub : {n}.", "Versiones en GitHub: {n}."),
