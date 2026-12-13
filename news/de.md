@@ -1,5 +1,10 @@
 # Neues in Portabilizer
 
+## v11.9
+
+- Neue Programmtexte sind in alle Oberflächensprachen übersetzt
+- Qt-Fenster: Beschriftungen, Schaltflächen und Dialoge, die russisch blieben, werden jetzt übersetzt
+
 ## v11.8
 
 - Qt-Fenster: Modus R (radikal) funktioniert jetzt direkt im neuen Fenster, das alte muss nicht mehr geöffnet werden. Die Version wird auf der Registerkarte "Versionen" umgeschaltet, das Fenster färbt sich rot, und vor dem Löschen der Quelle wird eine Bestätigung verlangt. Mehrere Ordner oder Discs werden im Feld "Datei oder Ordner" durch " | " getrennt eingegeben (im Modus R hängt die Schaltfläche "Ordner..." einen Ordner an die Liste an). Die Verknüpfung "Portabilizer (R)" öffnet das Qt-Fenster direkt im Modus R

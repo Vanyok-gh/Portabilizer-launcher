@@ -1,5 +1,10 @@
 # Noutăți în Portabilizer
 
+## v11.9
+
+- Textele noi ale programului sunt traduse în toate limbile interfeței
+- Fereastra Qt: etichetele, butoanele și dialogurile rămase în rusă sunt acum traduse
+
 ## v11.8
 
 - Fereastra Qt: Modul R (radical) funcționează acum direct în fereastra nouă, fără a mai deschide fereastra veche. Versiunea se comută în fila "Versiuni", fereastra devine roșie și se cere confirmare înainte de ștergerea sursei. Mai multe foldere sau discuri se introduc în câmpul "Fișier sau folder", separate prin " | " (în Modul R butonul "Folder..." adaugă un folder la listă). Comanda rapidă "Portabilizer (R)" deschide fereastra Qt direct în Modul R

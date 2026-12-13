@@ -1,5 +1,10 @@
 # Kas jauns Portabilizer
 
+## v11.9
+
+- Programmas jaunie teksti ir iztulkoti visās saskarnes valodās
+- Qt logs: uzraksti, pogas un dialoglodziņi, kas palika krievu valodā, tagad tiek tulkoti
+
 ## v11.8
 
 - Qt logs: režīms R (radikālais) tagad darbojas tieši jaunajā logā, veco atvērt nevajag. Versiju pārslēdz cilnē „Versijas“, logs kļūst sarkans, un pirms avota dzēšanas tiek prasīts apstiprinājums. Vairākas mapes vai diskus ievada laukā „Fails vai mape“, atdalot ar " | " (režīmā R poga „Mape...“ pievieno mapi sarakstam). Saīsne „Portabilizer (R)“ atver Qt logu uzreiz režīmā R

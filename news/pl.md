@@ -1,5 +1,10 @@
 # Co nowego w Portabilizer
 
+## v11.9
+
+- Nowe teksty programu przetłumaczono na wszystkie języki interfejsu
+- Okno Qt: etykiety, przyciski i okna dialogowe, które pozostawały po rosyjsku, są teraz tłumaczone
+
 ## v11.8
 
 - Okno Qt: tryb R (radykalny) działa teraz bezpośrednio w nowym oknie, nie trzeba otwierać starego. Wersję przełącza się na karcie "Wersje", okno robi się czerwone, a przed usunięciem źródła wymagane jest potwierdzenie. Kilka folderów lub płyt wpisuje się w polu "Plik lub folder", rozdzielając je znakiem " | " (w trybie R przycisk "Folder..." dodaje folder do listy). Skrót "Portabilizer (R)" otwiera okno Qt od razu w trybie R

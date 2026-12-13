@@ -1,5 +1,10 @@
 # Újdonságok a Portabilizerben
 
+## v11.9
+
+- A program új szövegei a felület összes nyelvére le vannak fordítva
+- Qt-ablak: az oroszul maradt feliratok, gombok és párbeszédablakok már le vannak fordítva
+
 ## v11.8
 
 - Qt-ablak: az R mód (radikális) mostantól közvetlenül az új ablakban működik, nem kell megnyitni a régit. A változat a "Verziók" lapon kapcsolható, az ablak pirosra vált, és a forrás törlése előtt megerősítést kér. Több mappát vagy lemezt a "Fájl vagy mappa" mezőbe lehet beírni " | " jellel elválasztva (R módban a "Mappa..." gomb hozzáfűz egy mappát a listához). A "Portabilizer (R)" parancsikon a Qt-ablakot rögtön R módban nyitja meg

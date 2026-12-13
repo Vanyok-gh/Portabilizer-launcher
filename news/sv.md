@@ -1,5 +1,10 @@
 # Nytt i Portabilizer
 
+## v11.9
+
+- Nya programtexter är översatta till alla gränssnittsspråk
+- Qt-fönstret: etiketter, knappar och dialogrutor som förblev på ryska översätts nu
+
 ## v11.8
 
 - Qt-fönstret: läge R (radikalt) fungerar nu direkt i det nya fönstret, det gamla behöver inte öppnas. Versionen växlas på fliken "Versioner", fönstret blir rött och du får bekräfta innan källan tas bort. Flera mappar eller skivor anges i fältet "Fil eller mapp" åtskilda med " | " (i läge R lägger knappen "Mapp..." till en mapp i listan). Genvägen "Portabilizer (R)" öppnar Qt-fönstret direkt i läge R

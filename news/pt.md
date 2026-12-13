@@ -1,5 +1,10 @@
 # Novidades do Portabilizer
 
+## v11.9
+
+- Os novos textos do programa foram traduzidos para todos os idiomas da interface
+- Janela Qt: rótulos, botões e diálogos que continuavam em russo agora são traduzidos
+
 ## v11.8
 
 - Janela Qt: o modo R (radical) agora funciona direto na nova janela, sem precisar abrir a antiga. A versão é alternada na aba "Versões", a janela fica vermelha e uma confirmação é pedida antes de a origem ser excluída. Várias pastas ou discos são informados no campo "Arquivo ou pasta" separados por " | " (no modo R o botão "Pasta..." acrescenta uma pasta à lista). O atalho "Portabilizer (R)" abre a janela Qt direto no modo R

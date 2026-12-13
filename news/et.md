@@ -1,5 +1,10 @@
 # Mis on Portabilizeris uut
 
+## v11.9
+
+- Programmi uued tekstid on tõlgitud kõigisse liidese keeltesse
+- Qt aken: venekeelseks jäänud sildid, nupud ja dialoogid on nüüd tõlgitud
+
 ## v11.8
 
 - Qt aken: R-režiim (radikaalne) töötab nüüd otse uues aknas, vana akent pole vaja avada. Versiooni vahetatakse vahekaardil "Versioonid", aken muutub punaseks ja enne lähtefaili kustutamist küsitakse kinnitust. Mitu kausta või ketast sisestatakse väljale "Fail või kaust" eraldajaga " | " (R-režiimis lisab nupp "Kaust..." kausta loendisse). Otsetee "Portabilizer (R)" avab Qt akna kohe R-režiimis

@@ -1,5 +1,10 @@
 # Uutta Portabilizerissa
 
+## v11.9
+
+- Ohjelman uudet tekstit on käännetty kaikille käyttöliittymän kielille
+- Qt-ikkuna: venäjäksi jääneet otsikot, painikkeet ja valintaikkunat käännetään nyt
+
 ## v11.8
 
 - Qt-ikkuna: tila R (radikaali) toimii nyt suoraan uudessa ikkunassa, vanhaa ei tarvitse avata. Versio vaihdetaan "Versiot"-välilehdellä, ikkuna muuttuu punaiseksi ja ennen lähteen poistamista pyydetään vahvistus. Useat kansiot tai levyt annetaan "Tiedosto tai kansio" -kentässä merkillä " | " eroteltuina (R-tilassa painike "Kansio..." lisää kansion luetteloon). Pikakuvake "Portabilizer (R)" avaa Qt-ikkunan suoraan R-tilassa

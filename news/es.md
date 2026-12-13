@@ -1,5 +1,10 @@
 # Novedades de Portabilizer
 
+## v11.9
+
+- Los nuevos textos del programa están traducidos a todos los idiomas de la interfaz
+- Ventana Qt: las etiquetas, botones y diálogos que seguían en ruso ahora se traducen
+
 ## v11.8
 
 - Ventana Qt: el modo R (radical) ahora funciona directamente en la ventana nueva, sin necesidad de abrir la antigua. La versión se cambia en la pestaña "Versiones", la ventana se vuelve roja y se pide confirmación antes de borrar el origen. Varias carpetas o discos se introducen en el campo "Archivo o carpeta" separados por " | " (en el modo R, el botón "Carpeta..." añade una carpeta a la lista). El acceso directo "Portabilizer (R)" abre la ventana Qt directamente en el modo R

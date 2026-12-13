@@ -1,5 +1,10 @@
 # Nieuw in Portabilizer
 
+## v11.9
+
+- Nieuwe programmateksten zijn vertaald in alle interfacetalen
+- Qt-venster: labels, knoppen en dialogen die Russisch bleven, worden nu vertaald
+
 ## v11.8
 
 - Qt-venster: modus R (radicaal) werkt nu rechtstreeks in het nieuwe venster, het oude hoeft niet meer geopend te worden. De versie wordt gewisseld op het tabblad "Versies", het venster wordt rood en er wordt om bevestiging gevraagd voordat de bron wordt verwijderd. Meerdere mappen of schijven voert u in het veld "Bestand of map" in, gescheiden door " | " (in modus R voegt de knop "Map..." een map aan de lijst toe). De snelkoppeling "Portabilizer (R)" opent het Qt-venster direct in modus R

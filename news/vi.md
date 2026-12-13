@@ -1,5 +1,10 @@
 # Có gì mới trong Portabilizer
 
+## v11.9
+
+- Các chuỗi mới của chương trình đã được dịch sang mọi ngôn ngữ giao diện
+- Cửa sổ Qt: nhãn, nút và hộp thoại trước đây vẫn bằng tiếng Nga nay đã được dịch
+
 ## v11.8
 
 - Cửa sổ Qt: Chế độ R (triệt để) giờ hoạt động ngay trong cửa sổ mới, không cần mở cửa sổ cũ. Phiên bản được chuyển ở thẻ "Phiên bản", cửa sổ chuyển sang màu đỏ, và chương trình hỏi xác nhận trước khi xóa nguồn. Nhiều thư mục hoặc đĩa được nhập vào ô "Tệp hoặc thư mục", phân tách bằng " | " (trong Chế độ R, nút "Thư mục..." thêm thư mục vào danh sách). Lối tắt "Portabilizer (R)" mở cửa sổ Qt thẳng vào Chế độ R

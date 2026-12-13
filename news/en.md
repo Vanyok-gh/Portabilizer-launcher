@@ -1,5 +1,10 @@
 # What's new in Portabilizer
 
+## v11.9
+
+- New program strings are translated into all interface languages
+- Qt window: captions, buttons and dialogs that stayed in Russian are now translated
+
 ## v11.8
 
 - Qt window: Mode R (radical) now works right in the new window, no need to open the old one. The version is switched on the "Versions" tab, the window turns red, and confirmation is asked before the source is deleted. Several folders or discs are entered in the "File or folder" field separated by " | " (in Mode R the "Folder..." button appends a folder to the list). The "Portabilizer (R)" shortcut opens the Qt window directly in Mode R

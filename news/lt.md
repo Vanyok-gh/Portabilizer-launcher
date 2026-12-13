@@ -1,5 +1,10 @@
 # Kas naujo Portabilizer
 
+## v11.9
+
+- Nauji programos tekstai išversti į visas sąsajos kalbas
+- Qt langas: rusiškai likę užrašai, mygtukai ir dialogai dabar verčiami
+
 ## v11.8
 
 - Qt langas: režimas R (radikalus) dabar veikia tiesiog naujajame lange, senojo atidaryti nereikia. Versija perjungiama kortelėje „Versijos“, langas tampa raudonas, o prieš ištrinant šaltinį prašoma patvirtinimo. Keli aplankai ar diskai įvedami lauke „Failas arba aplankas“, atskiriant " | " (režime R mygtukas „Aplankas...“ prideda aplanką į sąrašą). Šaukinys „Portabilizer (R)“ atidaro Qt langą iškart režime R

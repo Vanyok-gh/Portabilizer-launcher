@@ -1,5 +1,10 @@
 # Portabilizer'da neler yeni
 
+## v11.9
+
+- Programın yeni metinleri tüm arayüz dillerine çevrildi
+- Qt penceresi: Rusça kalan etiketler, düğmeler ve iletişim kutuları artık çevriliyor
+
 ## v11.8
 
 - Qt penceresi: R modu (radikal) artık doğrudan yeni pencerede çalışıyor, eskisini açmaya gerek yok. Sürüm "Sürümler" sekmesinden değiştirilir, pencere kırmızıya döner ve kaynak silinmeden önce onay istenir. Birden fazla klasör veya disk, "Dosya veya klasör" alanına " | " ile ayrılarak girilir (R modunda "Klasör..." düğmesi listeye klasör ekler). "Portabilizer (R)" kısayolu Qt penceresini doğrudan R modunda açar

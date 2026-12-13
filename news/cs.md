@@ -1,5 +1,10 @@
 # Co je nového v Portabilizeru
 
+## v11.9
+
+- Nové texty programu jsou přeloženy do všech jazyků rozhraní
+- Okno Qt: popisky, tlačítka a dialogy, které zůstávaly v ruštině, se nyní překládají
+
 ## v11.8
 
 - Okno Qt: Režim R (radikální) nyní funguje přímo v novém okně, staré není třeba otevírat. Verze se přepíná na kartě "Verze", okno zčervená a před smazáním zdroje se vyžádá potvrzení. Více složek nebo disků se zadává do pole "Soubor nebo složka" oddělených znakem " | " (v Režimu R tlačítko "Složka..." přidá složku do seznamu). Zástupce "Portabilizer (R)" otevře okno Qt rovnou v Režimu R

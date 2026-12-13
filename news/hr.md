@@ -1,5 +1,10 @@
 # Što je novo u Portabilizeru
 
+## v11.9
+
+- Novi tekstovi programa prevedeni su na sve jezike sučelja
+- Qt prozor: natpisi, gumbi i dijalozi koji su ostajali na ruskom sada se prevode
+
 ## v11.8
 
 - Qt prozor: način R (radikalni) sada radi izravno u novom prozoru, ne treba otvarati stari. Verzija se prebacuje na kartici „Verzije“, prozor postaje crven, a prije brisanja izvora traži se potvrda. Više mapa ili diskova unosi se u polje „Datoteka ili mapa“ odvojeno znakom " | " (u načinu R gumb „Mapa...“ dodaje mapu na popis). Prečac „Portabilizer (R)“ otvara Qt prozor izravno u načinu R

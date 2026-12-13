@@ -1,5 +1,10 @@
 # Yang baru di Portabilizer
 
+## v11.9
+
+- Teks baru program telah diterjemahkan ke semua bahasa antarmuka
+- Jendela Qt: label, tombol, dan dialog yang tetap berbahasa Rusia kini diterjemahkan
+
 ## v11.8
 
 - Jendela Qt: Mode R (radikal) kini berfungsi langsung di jendela baru, tidak perlu membuka jendela lama. Versi dipilih di tab "Versi", jendela berubah menjadi merah, dan konfirmasi diminta sebelum sumber dihapus. Beberapa folder atau disk dimasukkan di kolom "File atau folder" dengan pemisah " | " (dalam Mode R, tombol "Folder..." menambahkan folder ke daftar). Pintasan "Portabilizer (R)" membuka jendela Qt langsung dalam Mode R
