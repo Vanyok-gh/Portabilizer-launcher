@@ -56,3 +56,9 @@ for code in CODES:
     check(w.tabs.tabText(1) == tr("Лаунчер"), f"язык {code}")
     w.deleteLater()
 print(f"окно Qt: {n[0]} проверок пройдено")
+
+# оттенки одного цвета остаются разными, подпись на кнопке читается
+made = [T.make_theme_from_color(c, "dark") for c in ("#0044cc", "#3377ff", "#99bbff", "#ccddff", "#ffee00")]
+check([t["accent"] for t in made] == ["#0044cc", "#3377ff", "#99bbff", "#ccddff", "#ffee00"], "кнопки ровно выбранного цвета")
+check(all(T.contrast(t["accent_fg"], t["accent"]) >= 4.5 for t in made), "подпись на кнопке читается")
+print(f"оттенки: {n[0]} проверок пройдено")

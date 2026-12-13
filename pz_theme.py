@@ -284,6 +284,11 @@ def contrast(a: str, b: str) -> float:
     return (la + 0.05) / (lb + 0.05)
 
 
+def text_on(color: str) -> str:
+    """Чёрная или белая подпись на этом цвете."""
+    return "#ffffff" if contrast("#ffffff", color) >= contrast("#000000", color) else "#000000"
+
+
 def make_theme_from_color(accent: str, kind: str = "dark", bg_tint=None, name="Мой цвет",
                           radical=False) -> dict:
     """Полная палитра из одного выбранного цвета.
@@ -328,22 +333,17 @@ def make_theme_from_color(accent: str, kind: str = "dark", bg_tint=None, name="�
     ok, warn, danger = (readable(x, [bg, surface], 4.5, up=dark) for x in (ok, warn, danger))
     dis = hls(th, 0.45, min(sat, 0.10))
 
-    # акцент: белый текст на нём должен читаться. Серый цвет остаётся серым, а не превращается в красный
-    h, l, sa = colorsys.rgb_to_hls(*rgb(accent))
-    if sa >= 0.08:
-        sa = max(sa, 0.45)
-    acc = readable(hls(h, l, sa), ["#ffffff"], 4.6, up=False)
-    l = colorsys.rgb_to_hls(*rgb(acc))[1]
-    hover = hls(h, l - 0.05, sa)
-    if contrast("#ffffff", hover) < 4.5:
+    # кнопки и выделение: ровно выбранный цвет (иначе светлые оттенки сливаются в один), а подпись на нём
+    # чёрная или белая - что читается лучше (у одной из двух контраст всегда не ниже 4,5:1)
+    acc = accent.lower()
+    acf = text_on(acc)
+    h, l, sa = colorsys.rgb_to_hls(*rgb(acc))
+    hover = hls(h, l + (0.06 if acf == "#000000" else -0.06), sa)
+    if contrast(acf, hover) < 4.5:
         hover = acc
-    if dark:
-        sel_bg, sel_fg = readable(hls(h, 0.30, sa), ["#ffffff"], 4.6, up=False), "#ffffff"
-    else:
-        sel_bg = hls(h, 0.86, sa)
-        sel_fg = readable(hls(th, 0.11, min(sat, 0.30)), [sel_bg], 4.5, up=False)
+    sel_bg, sel_fg = acc, acf
     return dict(name=name, kind="dark" if dark else "light", r=bool(radical), bg=bg, surface=surface,
-                surface2=surface2, fg=fg, muted=muted, border=border, accent=acc, accent_fg="#ffffff",
+                surface2=surface2, fg=fg, muted=muted, border=border, accent=acc, accent_fg=acf,
                 hover=hover, sel_bg=sel_bg, sel_fg=sel_fg, ok=ok, warn=warn, danger=danger, dis=dis)
 
 

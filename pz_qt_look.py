@@ -1,6 +1,8 @@
 """Оформление окна на Qt (как в Portabilizer): стиль из палитры темы, синяя тема, цвета под картинку."""
 import colorsys
 
+import pz_theme as T
+
 SCALES = (80, 90, 100, 110, 125, 150)       # размер интерфейса, %
 ALPHAS = (0, 10, 20, 30, 40, 50)            # прозрачность окна, %
 
@@ -21,6 +23,8 @@ def rgba(hexcolor: str, alpha: int) -> str:
 def style_sheet(t: dict, panel: int, tab: int, button: int, field: int, scale: int = 100) -> str:
     """Таблица стилей Qt из палитры темы. Числа panel/tab/button/field: непрозрачность 0..255."""
     px = max(8, round(14 * scale / 100))
+    # кнопки полупрозрачные: цвет подписи выбирается по тому, что получается на экране поверх фона темы
+    on_button = T.text_on(T._mix(t['bg'], t['accent'], button / 255))
     return f"""
 QWidget {{ color: {t['fg']}; font-size: {px}px; }}
 QDialog, QMessageBox {{ background: {t['bg']}; }}
@@ -28,11 +32,11 @@ QLabel {{ background: transparent; }}
 QTabWidget::pane {{ background: {rgba(t['surface'], panel)}; border: 1px solid {rgba(t['border'], 170)}; border-radius: 8px; }}
 QTabBar::tab {{ background: {rgba(t['surface2'], tab)}; padding: 8px 11px; margin-right: 2px;
                 border-top-left-radius: 8px; border-top-right-radius: 8px; }}
-QTabBar::tab:selected {{ background: {rgba(t['accent'], button)}; color: {t['accent_fg']}; }}
-QPushButton {{ background: {rgba(t['accent'], button)}; color: {t['accent_fg']};
+QTabBar::tab:selected {{ background: {rgba(t['accent'], button)}; color: {on_button}; }}
+QPushButton {{ background: {rgba(t['accent'], button)}; color: {on_button};
                border: 1px solid {rgba(t['border'], 200)}; border-radius: 8px; padding: 8px 16px; }}
-QPushButton:hover {{ background: {t['hover']}; }}
-QPushButton:disabled {{ color: {rgba(t['accent_fg'], 110)}; }}
+QPushButton:hover {{ background: {t['hover']}; color: {t['accent_fg']}; }}
+QPushButton:disabled {{ color: {rgba(on_button, 110)}; }}
 QLineEdit, QPlainTextEdit, QComboBox, QProgressBar, QTableWidget, QListWidget {{ background: {rgba(t['surface'], field)};
                border: 1px solid {rgba(t['border'], 200)}; border-radius: 6px; padding: 5px; }}
 QComboBox QAbstractItemView {{ background: {t['surface']}; color: {t['fg']};
@@ -54,6 +58,9 @@ QHeaderView {{ background: transparent; border: none; }}
 QRadioButton::indicator {{ width: 12px; height: 12px; border-radius: 7px; border: 1px solid {t['muted']}; background: {t['surface']}; }}
 QRadioButton::indicator:checked {{ background: {t['accent']}; border: 1px solid {t['fg']}; }}
 QTabBar QToolButton {{ background: {t['surface2']}; border: 1px solid {t['border']}; }}
+QSlider::groove:horizontal {{ height: 4px; border-radius: 2px; background: {rgba(t['border'], 200)}; }}
+QSlider::sub-page:horizontal {{ background: {t['accent']}; border-radius: 2px; }}
+QSlider::handle:horizontal {{ width: 14px; margin: -6px 0; border-radius: 7px; background: {t['fg']}; }}
 QToolTip {{ background: {t['surface']}; color: {t['fg']}; }}
 QTabWidget QStackedWidget > QWidget {{ background: transparent; }}
 """
